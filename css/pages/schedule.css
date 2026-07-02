@@ -1,0 +1,30 @@
+/* ── Schedule Page ── */
+.schedules-list {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: 1fr;
+}
+.schedule-card { margin-bottom: 0; }
+@media (min-width: 640px) { .schedules-list { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 992px) { .schedules-list { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 1200px) { .schedules-list { grid-template-columns: repeat(4, 1fr); } }
+.schedule-now-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-xs);
+  color: var(--success-600);
+  font-weight: var(--font-semibold);
+  padding: 2px 8px;
+  background: var(--success-100);
+  border-radius: var(--radius-full);
+  margin-left: var(--space-2);
+}
+.schedule-now-indicator::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--success-500);
+  animation: pulse-dot 1.5s ease infinite;
+}

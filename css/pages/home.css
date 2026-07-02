@@ -1,0 +1,72 @@
+/* ── Home Page ── */
+.home-section-title {
+  font-size: var(--text-lg);
+  font-weight: var(--font-bold);
+  margin-bottom: var(--space-3);
+  margin-top: var(--space-6);
+  padding: 0 var(--space-1);
+}
+
+/* "Para ti" recommendations grid */
+.reco-grid {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(2, 1fr);
+}
+@media (min-width: 768px) { .reco-grid { grid-template-columns: repeat(4, 1fr); } }
+
+/* "Abiertos ahora" cards */
+.open-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-4);
+  width: 210px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  transition: box-shadow var(--duration-normal), transform var(--duration-normal), border-color var(--duration-normal);
+}
+.open-card:hover {
+  box-shadow: var(--shadow-card-hover);
+  transform: translateY(-4px);
+  border-color: var(--primary-200);
+}
+.open-card .open-emoji {
+  font-size: 2rem;
+  width: 52px; height: 52px;
+  border-radius: var(--radius-md);
+  background: var(--success-50);
+  display: flex; align-items: center; justify-content: center;
+}
+.open-card .open-name {
+  font-family: var(--font-heading);
+  font-weight: var(--font-bold);
+  font-size: var(--text-base);
+  margin-top: var(--space-1);
+}
+.open-card .open-meta {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  display: flex; align-items: center; gap: 4px;
+}
+.open-card .badge-ucv { align-self: flex-start; margin-top: var(--space-1); }
+
+@media (min-width: 992px) {
+  .open-card { width: auto; }
+  .h-scroll { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+
+  /* Desktop quick actions become a 4-up grid of equal-height cards */
+  .quick-actions {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-4);
+  }
+  .quick-action { flex-direction: column; align-items: flex-start; text-align: left; }
+  .quick-action .qa-arrow { display: none; }
+
+  .highlight-card { padding: var(--space-6); }
+  .highlight-card .highlight-icon { font-size: 2.6rem; }
+}

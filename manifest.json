@@ -1,0 +1,26 @@
+{
+  "name": "Come Bien UCV — Guía Nutricional",
+  "short_name": "Come Bien UCV",
+  "description": "Tu guía nutricional universitaria. Restaurantes saludables cerca del campus UCV.",
+  "start_url": "index.html#/home",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F2044",
+  "theme_color": "#0F2044",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "assets/images/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

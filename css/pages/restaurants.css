@@ -1,0 +1,42 @@
+/* ── Restaurants Page ── */
+.restaurants-header-info {
+  margin-top: var(--space-2);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  color: rgba(255,255,255,0.6);
+}
+.restaurants-list {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: 1fr;
+}
+
+.rest-address {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: var(--space-2);
+}
+
+/* Live "open" dot */
+.live-dot {
+  display: inline-block;
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--success-500);
+  animation: pulse-dot 1.5s ease infinite;
+}
+
+@media (min-width: 640px) {
+  .restaurants-list { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 992px) {
+  .restaurants-list { grid-template-columns: repeat(3, 1fr); }
+  .restaurant-card { flex-direction: column; align-items: flex-start; }
+  .restaurant-card .rest-img { width: 64px; height: 64px; font-size: 2rem; }
+  .restaurant-card .rest-status { align-self: flex-start; margin-top: var(--space-2); }
+}

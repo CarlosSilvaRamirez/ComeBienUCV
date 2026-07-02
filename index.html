@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Come Bien UCV — Tu guía nutricional universitaria. Encuentra restaurantes saludables cerca de la Universidad César Vallejo.">
+  <meta name="theme-color" content="#0F2044">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Come Bien UCV">
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Come Bien UCV">
+  <meta property="og:description" content="Tu guía nutricional universitaria. Restaurantes saludables cerca del campus.">
+  <meta property="og:type" content="website">
+
+  <title>Come Bien UCV — Guía Nutricional Universitaria</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="apple-touch-icon" href="assets/images/logo.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 (CSS only) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- App Styles -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <!-- Page Styles -->
+  <link rel="stylesheet" href="css/pages/landing.css">
+  <link rel="stylesheet" href="css/pages/auth.css">
+  <link rel="stylesheet" href="css/pages/home.css">
+  <link rel="stylesheet" href="css/pages/restaurants.css">
+  <link rel="stylesheet" href="css/pages/menu.css">
+  <link rel="stylesheet" href="css/pages/schedule.css">
+  <link rel="stylesheet" href="css/pages/tips.css">
+  <link rel="stylesheet" href="css/pages/favorites.css">
+  <link rel="stylesheet" href="css/pages/profile.css">
+  <link rel="stylesheet" href="css/pages/search.css">
+
+  <!-- Responsive (load last) -->
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- SPA Root -->
+  <div id="app">
+    <!-- Persistent navigation (bottom on mobile / top bar on desktop) -->
+    <nav id="app-nav" class="hidden" aria-label="Navegación principal"></nav>
+
+    <main id="page-content">
+      <div style="display:flex;align-items:center;justify-content:center;min-height:100vh;min-height:100dvh;">
+        <div class="text-center">
+          <div class="animate-spin" style="font-size:2rem;display:inline-block;">🍽️</div>
+          <p class="mt-3 text-muted">Cargando Come Bien UCV...</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Data -->
+  <script src="js/data/restaurants.js"></script>
+  <script src="js/data/dishes.js"></script>
+  <script src="js/data/tips.js"></script>
+
+  <!-- Utilities -->
+  <script src="js/utils/helpers.js"></script>
+  <script src="js/utils/motion.js"></script>
+
+  <!-- Services -->
+  <script src="js/services/auth.service.js"></script>
+  <script src="js/services/preferences.service.js"></script>
+  <script src="js/services/favorites.service.js"></script>
+  <script src="js/services/ratings.service.js"></script>
+  <script src="js/services/notifications.service.js"></script>
+
+  <!-- Components -->
+  <script src="js/components/toast.component.js"></script>
+  <script src="js/components/modal.component.js"></script>
+  <script src="js/components/navbar.component.js"></script>
+  <script src="js/components/notifications.component.js"></script>
+
+  <!-- Pages -->
+  <script src="js/pages/landing.page.js"></script>
+  <script src="js/pages/login.page.js"></script>
+  <script src="js/pages/register.page.js"></script>
+  <script src="js/pages/home.page.js"></script>
+  <script src="js/pages/restaurants.page.js"></script>
+  <script src="js/pages/restaurant-detail.page.js"></script>
+  <script src="js/pages/dish-detail.page.js"></script>
+  <script src="js/pages/schedule.page.js"></script>
+  <script src="js/pages/tips.page.js"></script>
+  <script src="js/pages/favorites.page.js"></script>
+  <script src="js/pages/profile.page.js"></script>
+  <script src="js/pages/search.page.js"></script>
+
+  <!-- Router & App -->
+  <script src="js/router.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

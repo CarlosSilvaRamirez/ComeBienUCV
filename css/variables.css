@@ -1,0 +1,215 @@
+/* ============================================
+   Come Bien UCV — Design Tokens
+   ============================================ */
+
+:root {
+  /* ── Primary (Header & Brand Blues) ── */
+  --primary-950: #060E1A;
+  --primary-900: #0A1628;
+  --primary-800: #0F2044;
+  --primary-700: #142D5C;
+  --primary-600: #1A3A74;
+  --primary-500: #2050A0;
+  --primary-400: #3B7DDB;
+  --primary-300: #6BA3EF;
+  --primary-200: #A3C9F7;
+  --primary-100: #DBEAFE;
+  --primary-50:  #EFF6FF;
+
+  /* ── Accent UCV Red ── */
+  --accent-900: #4A0D17;
+  --accent-800: #6B1220;
+  --accent-700: #8B1A2B;
+  --accent-600: #A52035;
+  --accent-500: #C0354A;
+  --accent-400: #E04D63;
+  --accent-300: #F08090;
+  --accent-200: #F8B0BC;
+  --accent-100: #FCE0E5;
+  --accent-50:  #FFF1F3;
+
+  /* ── Semantic Colors ── */
+  --success-600: #16A34A;
+  --success-500: #22C55E;
+  --success-400: #4ADE80;
+  --success-100: #DCFCE7;
+  --success-50:  #F0FDF4;
+
+  --danger-600: #DC2626;
+  --danger-500: #EF4444;
+  --danger-400: #F87171;
+  --danger-100: #FEE2E2;
+  --danger-50:  #FEF2F2;
+
+  --warning-600: #D97706;
+  --warning-500: #F59E0B;
+  --warning-400: #FBBF24;
+  --warning-100: #FEF3C7;
+  --warning-50:  #FFFBEB;
+
+  --info-600: #2563EB;
+  --info-500: #3B82F6;
+  --info-400: #60A5FA;
+  --info-100: #DBEAFE;
+  --info-50:  #EFF6FF;
+
+  /* ── Neutrals ── */
+  --neutral-950: #0A0F1A;
+  --neutral-900: #1E293B;
+  --neutral-800: #334155;
+  --neutral-700: #475569;
+  --neutral-600: #64748B;
+  --neutral-500: #94A3B8;
+  --neutral-400: #CBD5E1;
+  --neutral-300: #E2E8F0;
+  --neutral-200: #F1F5F9;
+  --neutral-100: #F8FAFC;
+  --neutral-50:  #FFFFFF;
+
+  /* ── Semantic Aliases ── */
+  --bg-body: var(--neutral-100);
+  --bg-card: var(--neutral-50);
+  --bg-section: var(--neutral-200);
+  --bg-header: linear-gradient(135deg, var(--primary-900) 0%, var(--primary-700) 50%, var(--primary-600) 100%);
+  --bg-header-solid: var(--primary-800);
+
+  --text-primary: var(--neutral-900);
+  --text-secondary: var(--neutral-600);
+  --text-muted: var(--neutral-500);
+  --text-inverse: var(--neutral-50);
+  --text-accent: var(--accent-700);
+
+  --border-color: var(--neutral-300);
+  --border-light: var(--neutral-200);
+  --divider: var(--neutral-300);
+
+  /* ── Dish Tags ── */
+  --tag-popular-bg: var(--success-100);
+  --tag-popular-text: var(--success-600);
+  --tag-oferta-bg: var(--warning-100);
+  --tag-oferta-text: var(--warning-600);
+  --tag-nuevo-bg: var(--info-100);
+  --tag-nuevo-text: var(--info-600);
+  --tag-recomendado-bg: var(--accent-100);
+  --tag-recomendado-text: var(--accent-700);
+
+  /* ── Tip Card Colors ── */
+  --tip-blue: var(--info-50);
+  --tip-yellow: var(--warning-50);
+  --tip-pink: var(--accent-50);
+  --tip-green: var(--success-50);
+
+  /* ── Typography ── */
+  --font-heading: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --text-xs:  0.75rem;   /* 12px */
+  --text-sm:  0.875rem;  /* 14px */
+  --text-base: 1rem;     /* 16px */
+  --text-lg:  1.125rem;  /* 18px */
+  --text-xl:  1.25rem;   /* 20px */
+  --text-2xl: 1.5rem;    /* 24px */
+  --text-3xl: 1.875rem;  /* 30px */
+  --text-4xl: 2.25rem;   /* 36px */
+
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+  --font-extrabold: 800;
+
+  --leading-tight: 1.2;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+
+  /* ── Spacing ── */
+  --space-0: 0;
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+
+  /* ── Border Radius ── */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-full: 9999px;
+
+  /* ── Shadows ── */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.05), 0 2px 4px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.08), 0 4px 6px rgba(0, 0, 0, 0.04);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.1), 0 8px 10px rgba(0, 0, 0, 0.04);
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.06), 0 0 1px rgba(0, 0, 0, 0.08);
+  --shadow-card-hover: 0 8px 24px rgba(0, 0, 0, 0.12), 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-inner: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+  --shadow-glow: 0 0 20px rgba(32, 80, 160, 0.3);
+
+  /* ── Transitions ── */
+  --ease-default: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  --ease-spring: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-slow: 400ms;
+  --duration-slower: 600ms;
+
+  /* ── Z-index scale ── */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-navbar: 300;
+  --z-header: 400;
+  --z-modal-backdrop: 500;
+  --z-modal: 600;
+  --z-toast: 700;
+  --z-tooltip: 800;
+
+  /* ── Layout ── */
+  --navbar-height: 64px;
+  --nav-height-desktop: 74px;
+  --header-height: auto;
+  --container-max: 480px;
+  --container-wide: 1200px;
+  --container-padding: var(--space-4);
+  --safe-area-bottom: env(safe-area-inset-bottom, 0px);
+
+  /* ── Nutritional Bar Colors ── */
+  --nutrient-protein: #22C55E;
+  --nutrient-carbs: #3B82F6;
+  --nutrient-fat: #F59E0B;
+  --nutrient-fiber: #A855F7;
+}
+
+/* ── Dark Mode ── */
+[data-theme="dark"] {
+  --bg-body: var(--neutral-950);
+  --bg-card: var(--primary-900);
+  --bg-section: #111827;
+  --bg-header: linear-gradient(135deg, #030712 0%, #0F172A 50%, var(--primary-800) 100%);
+  --bg-header-solid: #030712;
+
+  --text-primary: var(--neutral-100);
+  --text-secondary: var(--neutral-400);
+  --text-muted: var(--neutral-500);
+
+  --border-color: #1E293B;
+  --border-light: #1E293B;
+  --divider: #1E293B;
+
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.3), 0 0 1px rgba(0, 0, 0, 0.4);
+  --shadow-card-hover: 0 8px 24px rgba(0, 0, 0, 0.4), 0 2px 8px rgba(0, 0, 0, 0.3);
+}
